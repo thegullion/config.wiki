@@ -1,3 +1,22 @@
+# Managing Deployments Using GE Deployment Repos
+
+## Anatomy of a Deployment Repo
+
+├── cloudfoundry.yml - configuration specifics for CloudFoundry
+├── credentials.yml - credentials to be used for cloudfoundry component deployment
+├── director.yml - bosh director UUID for deployment
+├── Makefile - TBD
+├── manifests - 
+│   └── manifest.yml - full manifest file. 
+├── monitoring.yml - syslog and sensu configurations
+├── name.yml - name of component being deployed
+├── networking.yml - network-specific information for component being deployed
+├── properties.yml - configuration properties for component deployment
+├── README 
+└── scaling.yml - component scaling configuration 
+
+1 directory, 12 files
+
 <div class="highlight highlight-source-yaml"><pre><span class="pl-s"><span class="pl-ent">networks:</span></span>
   <span class="pl-s"><span class="pl-ent">orig_key:</span> <span class="pl-s">- name: redis_z1 </span></span>
   <span class="pl-c1"><span class="pl-ent">type:</span> manual</span>
