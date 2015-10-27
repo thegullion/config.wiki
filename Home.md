@@ -19,6 +19,11 @@
 
 ## Using Spruce to merge changes 
 
+###Example - network configuration update
+
+‘git pull’  ensures you are working off the most recent commit, 
+
+
 <div class="highlight highlight-source-yaml"><pre><span class="pl-s"><span class="pl-ent">networks:</span></span>
   <span class="pl-s"><span class="pl-ent">orig_key:</span> <span class="pl-s">- name: redis_z1 </span></span>
   <span class="pl-c1"><span class="pl-ent">type:</span> manual</span>
