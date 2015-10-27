@@ -1,5 +1,11 @@
 # Managing Deployments Using GE Deployment Repos
 
+<h1><a id="user-content-getting-started" class="anchor" href="#getting-started" aria-hidden="true"><span class="octicon octicon-link"></span></a>Getting started</h1>
+
+<div class="highlight highlight-source-shell"><pre><span class="pl-c"># Clone the repository</span>
+git clone https://github.com/nttlabs/bosh_scaler.git
+<span class="pl-c1">cd</span> bosh_scaler
+
 ## Anatomy of a Deployment Repo
 
      ├── cloudfoundry.yml - configuration specifics for CloudFoundry
