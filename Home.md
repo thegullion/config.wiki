@@ -17,6 +17,8 @@
 
 1 directory, 12 files
 
+# Using Spruce to merge changes 
+
 <div class="highlight highlight-source-yaml"><pre><span class="pl-s"><span class="pl-ent">networks:</span></span>
   <span class="pl-s"><span class="pl-ent">orig_key:</span> <span class="pl-s">- name: redis_z1 </span></span>
   <span class="pl-c1"><span class="pl-ent">type:</span> manual</span>
