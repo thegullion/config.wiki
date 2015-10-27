@@ -24,12 +24,12 @@
 git clone https://github.svc.ice.gecis.io/industrial-cloud-cf/p-redis-deployments/
 <span class="pl-c1">cd</span> p-redis-deployments
 
+</pre></div>
 
 ## Using Spruce to merge changes 
 
 ###Example - network configuration update
 
-‘git pull’  ensures you are working off the most recent commit, 
 
 
 <div class="highlight highlight-source-yaml"><pre><span class="pl-s"><span class="pl-ent">networks:</span></span>
