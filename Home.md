@@ -1,11 +1,5 @@
 # Managing Deployments Using GE Deployment Repos
 
-<h1><a id="user-content-getting-started" class="anchor" href="#getting-started" aria-hidden="true"><span class="octicon octicon-link"></span></a>Getting started</h1>
-
-<div class="highlight highlight-source-shell"><pre><span class="pl-c"># Clone the repository</span>
-git clone https://github.com/nttlabs/bosh_scaler.git
-<span class="pl-c1">cd</span> bosh_scaler
-
 ## Anatomy of a Deployment Repo
 
      ├── cloudfoundry.yml - configuration specifics for CloudFoundry
@@ -22,6 +16,14 @@ git clone https://github.com/nttlabs/bosh_scaler.git
      └── scaling.yml - component scaling configuration 
 
 1 directory, 12 files
+
+# Working
+<h1><a id="user-content-getting-started" class="anchor" href="#getting-started" aria-hidden="true"><span class="octicon octicon-link"></span></a>Getting started</h1>
+
+<div class="highlight highlight-source-shell"><pre><span class="pl-c"># Clone the repository</span>
+git clone https://github.svc.ice.gecis.io/industrial-cloud-cf/p-redis-deployments/
+<span class="pl-c1">cd</span> p-redis-deployments
+
 
 ## Using Spruce to merge changes 
 
