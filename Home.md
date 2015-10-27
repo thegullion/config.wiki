@@ -1,29 +1,20 @@
-Welcome to the config wiki!
-<div class="highlight highlight-source-yaml"><pre><span class="pl-s"><span class="pl-ent">top:</span></span>
-  <span class="pl-s"><span class="pl-ent">orig_key:</span> <span class="pl-s">This is a string attached to a key</span></span>
-  <span class="pl-c1"><span class="pl-ent">number:</span> 50</span>
-  <span class="pl-s"><span class="pl-ent">array1:</span></span>
-  <span class="pl-s">- <span class="pl-s">first element</span></span>
-  <span class="pl-s">- <span class="pl-s">second element</span></span>
-  <span class="pl-s">- <span class="pl-s">third element</span></span>
-  <span class="pl-s"><span class="pl-ent">map:</span></span>
-    <span class="pl-s"><span class="pl-ent">key1:</span> <span class="pl-s">v1</span></span>
-    <span class="pl-s"><span class="pl-ent">key2:</span> <span class="pl-s">v2</span></span>
-    <span class="pl-s"><span class="pl-ent">key3:</span></span>
-      <span class="pl-s"><span class="pl-ent">subkey1:</span> <span class="pl-s">vv1</span></span>
-      <span class="pl-s"><span class="pl-ent">subkey2:</span> <span class="pl-s">vv2</span></span>
-      <span class="pl-s"><span class="pl-ent">subkey3:</span></span>
-      <span class="pl-s">- <span class="pl-s">nested element 1</span></span>
-      <span class="pl-s">- <span class="pl-s">nested element 2</span></span>
-
-  <span class="pl-c1"><span class="pl-ent">1:</span> 430.0</span>
-  <span class="pl-s"><span class="pl-ent">2:</span> <span class="pl-s">this starts as a string</span></span>
-  <span class="pl-s"><span class="pl-ent">array2:</span></span>
-  <span class="pl-c1">- 1</span>
-  <span class="pl-c1">- 2</span>
-  <span class="pl-c1">- 3</span>
-  <span class="pl-c1">- 4</span>
-  <span class="pl-s"><span class="pl-ent">inline_array_merge:</span></span>
-  <span class="pl-s">- <span class="pl-s">will be overwritten</span></span>
-  <span class="pl-s">- <span class="pl-ent">this:</span> <span class="pl-s">will</span></span>
-    <span class="pl-s"><span class="pl-ent">be:</span> <span class="pl-s">merged</span></span></pre></div>
+<div class="highlight highlight-source-yaml"><pre><span class="pl-s"><span class="pl-ent">networks:</span></span>
+  <span class="pl-s"><span class="pl-ent">orig_key:</span> <span class="pl-s">- name: redis_z1 </span></span>
+  <span class="pl-c1"><span class="pl-ent">type:</span> manual</span>
+  <span class="pl-s"><span class="pl-ent">subnets:</span></span>
+  <span class="pl-s">- <span class="pl-s">range: 10.131.44.0/20</span></span>
+  <span class="pl-s">  <span class="pl-s">gateway: 10.131.44.1 </span></span>
+  <span class="pl-s">  <span class="pl-s">reserved:</span></span>
+  <span class="pl-s"> <span class="pl-ent"># p-redis ephemerals: 10.131.51.2  - 10.131.51.200</span></span>
+   <span class="pl-s"><span class="pl-ent"># p-redis static:     10.131.51.201 - 10.131.51.211</span> <span class="pl-s"></span></span>
+   <span class="pl-s"><span class="pl-ent"># p-redis ephemerals: 10.131.51.211 - 10.131.51.254</span> <span class="pl-s"></span></span>
+  <span class="pl-s"><span class="pl-ent">- 10.131.49.3 - 10.131.52.5</span></span>
+  <span class="pl-s"><span class="pl-ent">- 10.131.52.255 - 10.131.65.254</span></span>
+  <span class="pl-s"><span class="pl-ent">static:</span></span>
+    <span class="pl-s"><span class="pl-ent">- 10.131.51.201 - 10.131.51.211</span></span>
+  <span class="pl-s"><span class="pl-ent">dns:</span></span>
+   <span class="pl-s"><span class="pl-ent">- 10.128.99.14</span></span>
+   <span class="pl-s"><span class="pl-ent">- 10.64.99.15</span></span>
+  <span class="pl-s"><span class="pl-ent">cloud_properties:</span></span>
+  <span class="pl-s"><span class="pl-ent">  name: PR_BOSHSVC</span></span>
+</pre></div>
