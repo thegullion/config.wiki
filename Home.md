@@ -23,7 +23,6 @@
 <div class="highlight highlight-source-shell"><pre><span class="pl-c"># Clone the repository</span>
 git clone https://github.svc.ice.gecis.io/industrial-cloud-cf/p-redis-deployments/
 <span class="pl-c1">cd</span> p-redis-deployments
-
 </pre></div>
 
 ## Using Spruce to merge changes 
