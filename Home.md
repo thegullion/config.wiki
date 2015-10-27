@@ -17,7 +17,8 @@
 
 1 directory, 12 files
 
-# Working
+# Working with the GE Deployment Repo
+
 <h1><a id="user-content-getting-started" class="anchor" href="#getting-started" aria-hidden="true"><span class="octicon octicon-link"></span></a>Getting started</h1>
 
 <div class="highlight highlight-source-shell"><pre><span class="pl-c"># Clone the repository to deployments folder</span>
